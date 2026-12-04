@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Neptune - surf forecasts and session logbook for watermen; water-quality data for coastal protection." />
+    <title>Neptune</title>
+    <link rel="stylesheet" href="/src/home-game.css" />
+  </head>
+  <body>
+    <noscript>This application requires JavaScript.</noscript>
+    <div id="neptune-game" hidden></div>
+    <template id="neptune-game-template">
+      <iframe src="/game.html" title="Pingu sauve la planète"></iframe>
+    </template>
+    <div id="root"></div>
+    <script type="module" src="/src/home-game.ts"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

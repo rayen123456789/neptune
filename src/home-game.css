@@ -1,0 +1,11 @@
+body:has(#neptune-game:not([hidden])) {
+  margin: 0;
+}
+
+#neptune-game > iframe {
+  display: block;
+  inline-size: 100%;
+  block-size: 100vh;
+  block-size: 100dvh;
+  border: 0;
+}

@@ -1,0 +1,14 @@
+/* RouteError - centered recovery screen. */
+.box {
+  display: grid;
+  place-items: center;
+  min-block-size: 70dvh;
+  padding: var(--page-gutter);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
